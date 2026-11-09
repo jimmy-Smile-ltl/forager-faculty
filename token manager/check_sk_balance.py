@@ -3,11 +3,11 @@
 """
 oneapi SK 余额检查脚本
 
-读取 sk-keys.xlsx（列: 名称, sk密钥），只对「两列都有数据且格式正确（sk- 开头）」的密钥
+读取 SK 汇总表 xlsx（列: 名称, sk密钥），只对「两列都有数据且格式正确（sk- 开头）」的密钥
 发送一次最小 chat 请求（token 成本可忽略），判断当月额度是否用完。
 
 用法:
-    uv run --with openpyxl python check_sk_balance.py [xlsx路径] [--model primary-model] [--workers 8]
+    uv run --with openpyxl python check_sk_balance.py [xlsx路径] [--model <你的模型>] [--workers 8]
 
 输出:
     - 控制台: 明细表格 + 汇总统计
